@@ -106,6 +106,6 @@ OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
 OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 ## Related References
 
-1. CRED-1 - Domain Credibility Dataset for Pre-Bunking
-2. NetSET / Webgraph - Backlink-Outlink Network Dataset
-3. GNN - GCN & GAT for News Reliability Prediction
+1. [CRED-1 - Domain Credibility Dataset for Pre-Bunking](https://github.com/aloth/cred-1) - 2,672 domains with credibility score 0.0 to 1.0. Dataset Archive: https://doi.org/10.5281/zenodo.18769460
+2. [NetSET / Webgraph - Backlink-Outlink Network Dataset](https://doi.org/10.1184/R1/25174193.v1) - Attributed webgraph dataset with labeled news domains and their backlink / outlink connections from this paper.
+3. [GNN - GCN & GAT for News Reliability Prediction](https://arxiv.org/abs/2401.02379) - Code: https://github.com/CASOS-IDeaS-CMU/Detection-and-Discovery-of-Misinformation-Sources - GNN model for news site reliability prediction, F1 score 0.96 on PoliticalNews dataset.
